@@ -1,0 +1,12 @@
+Connecting to host 127.0.0.1, port 5201
+[  5] local 127.0.0.1 port 54212 connected to 127.0.0.1 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.82 GBytes  15.7 Gbits/sec    0   1023 KBytes       
+[  5]   1.00-2.00   sec  1.81 GBytes  15.5 Gbits/sec    8   1023 KBytes       
+[  5]   2.00-3.00   sec  1.91 GBytes  16.4 Gbits/sec    1    767 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-3.00   sec  5.55 GBytes  15.9 Gbits/sec    9             sender
+[  5]   0.00-3.00   sec  5.55 GBytes  15.9 Gbits/sec                  receiver
+
+iperf Done.
